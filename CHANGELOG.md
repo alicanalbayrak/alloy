@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.21.1](https://github.com/grafana/alloy/compare/v1.21.0...v1.21.1) (2026-10-19)
+
+
+### Bug Fixes 🐛
+
+* **prometheus.exporter.kafka:** Avoid panic on empty consumer group member assignment [backport] ([#7441](https://github.com/grafana/alloy/issues/7441)) ([9b6b80a](https://github.com/grafana/alloy/commit/9b6b80a0437a293069ce4d6a06e692c3d1fd0fba))
+
 ## [1.21.0](https://github.com/grafana/alloy/compare/v1.20.0...v1.21.0) (2026-10-16)
 
 
