@@ -1,5 +1,32 @@
 # Changelog
 
+## [1.22.0](https://github.com/grafana/alloy/compare/v1.21.0...v1.22.0) (2026-10-20)
+
+
+### ⚠ BREAKING CHANGES
+
+* **otelcol.connector:** Reject output signals that a connector cannot produce ([#7389](https://github.com/grafana/alloy/issues/7389))
+
+### Features 🌟
+
+* Add k8seventreceiver to the OTel Engine ([#7425](https://github.com/grafana/alloy/issues/7425)) ([48317f3](https://github.com/grafana/alloy/commit/48317f3e11a6d05f5016fa8311888dd0c521def5))
+* **otelcol.connector.exceptions:** Add exceptions connector component from otel collector contrib ([#7385](https://github.com/grafana/alloy/issues/7385)) ([782d4e3](https://github.com/grafana/alloy/commit/782d4e3534954a414e54db31c0b89c8c1d4a84a2))
+* **prometheus.operator:** Support Prometheus operator scrape classes ([#6466](https://github.com/grafana/alloy/issues/6466)) ([a941fb5](https://github.com/grafana/alloy/commit/a941fb54b92818df7f5bb58c6861b5a5f5523fe2))
+* **prometheus.snmp_exporter:** Support multiple config files ([#6892](https://github.com/grafana/alloy/issues/6892)) ([51f6ffb](https://github.com/grafana/alloy/commit/51f6ffbdcd2b3d51beb23881194eb74f5b93e5cd))
+
+
+### Bug Fixes 🐛
+
+* **database_observability.sql_server:** Parse TopSort and Spool wrappers and keep subtrees of unmodeled operators ([#7406](https://github.com/grafana/alloy/issues/7406)) ([2e887f6](https://github.com/grafana/alloy/commit/2e887f63d2e25dd8636c94adae8932401029813f))
+* **database_observability.sql_server:** Preserve query shape avoiding normalization ([#7395](https://github.com/grafana/alloy/issues/7395)) ([72bd5fc](https://github.com/grafana/alloy/commit/72bd5fc74fed69f1f82068c724d738c689b903ee))
+* **loki.process:** Move stage.logfmt to syntax.Validator ([#7446](https://github.com/grafana/alloy/issues/7446)) ([aba9a0e](https://github.com/grafana/alloy/commit/aba9a0e990ea06c43a24d8ac6e1764158c92ccd7))
+* **loki.process:** Move stage.luhn to syntax.Validator ([#7421](https://github.com/grafana/alloy/issues/7421)) ([beeec13](https://github.com/grafana/alloy/commit/beeec133958356996c788297434f493056cb48bd))
+* **loki.process:** Move stage.multiline to syntax.Validator ([#7420](https://github.com/grafana/alloy/issues/7420)) ([095f423](https://github.com/grafana/alloy/commit/095f4237ea946c138e160e078622815144b3bb90))
+* **loki.write:** WAL segment savepoints ([#7200](https://github.com/grafana/alloy/issues/7200)) ([2dcc043](https://github.com/grafana/alloy/commit/2dcc043203ce249c619890d3bf1ed09779fd8584))
+* **otelcol.connector:** Reject output signals that a connector cannot produce ([#7389](https://github.com/grafana/alloy/issues/7389)) ([5343639](https://github.com/grafana/alloy/commit/534363908d5374d79958345c54fc32311c96cb27))
+* **prometheus.exporter.kafka:** Avoid panic on empty consumer group member assignment ([#7428](https://github.com/grafana/alloy/issues/7428)) ([c49e0de](https://github.com/grafana/alloy/commit/c49e0de57eb3f6971aaddecf455daeaa4e119d20))
+* **prometheus.operator:** Initialize controller-runtime logging ([#7287](https://github.com/grafana/alloy/issues/7287)) ([072feda](https://github.com/grafana/alloy/commit/072feda4010d448c2c0e2ac008b6783bbbe7b1d4))
+
 ## [1.21.0](https://github.com/grafana/alloy/compare/v1.20.0...v1.21.0) (2026-10-16)
 
 
